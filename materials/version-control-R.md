@@ -80,6 +80,30 @@ data files and code in a more manageable way.
 
 ### Connect to the Git repo
 
+#### Connect to GitHub
+
+* Create a GitHub token, this is like a special password just for one computer
+
+```r
+usethis::create_github_token()
+```
+
+* Should open your browser
+* You may need to allow popups and try again
+
+* Select defaults
+* Create token
+* Copy token
+
+* Now add this token our local git setup so that it can use it to connect to GitHub
+
+```r
+gitcreds::gitcreds_set()
+```
+
+* Paste your token
+* Keep the webpage open in case you need to paste it again
+
 #### Posit Cloud
 
 1. Posit Cloud (in class org): New Project -> New Project from Git Repo
@@ -269,32 +293,6 @@ fish_data_cat = fish_data %>%
           the beginning.
 
 ### Push to a remote
-
-#### Connect to GitHub
-
-* To push to your remote we first have to connect to GitHub, which is a little tricky
-* First, log in to GitHub in your browser
-* Then create a GitHub token, this is like a special password just for one computer
-
-```r
-usethis::create_github_token()
-```
-
-* You may need to allow popups and try again
-
-* Select defaults
-* Create token
-* Copy token
-
-* Now add this token our local git setup so that it can use it to connect to GitHub
-
-```r
-gitcreds::gitcreds_set()
-```
-
-* Paste your password
-
-#### Push
 
 * `Push` sends your recent commits to the `origin` remote.
 
